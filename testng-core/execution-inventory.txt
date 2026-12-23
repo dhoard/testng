@@ -687,6 +687,15 @@ org.testng.internal.TestResultParametersTest#injectedXmlTestIsKeptByReference	PA
 org.testng.internal.TestResultParametersTest#nonCloneableParameterIsKeptByReference	PASS 1
 org.testng.internal.TestResultParametersTest#nullParameterSurvives	PASS 1
 org.testng.internal.UtilsTest#aBufferThatGivesUpPartWayLeavesNoFileBehind	PASS 2
+org.testng.internal.UtilsTest#aDirectoryWithTheNameOfTheFileStays	PASS 3
+org.testng.internal.UtilsTest#aFileCanBeInADirectoryThatDoesNotExist	PASS 3
+org.testng.internal.UtilsTest#aFileIsUtf8	PASS 3
+org.testng.internal.UtilsTest#aFileWithoutAnOutputDirectoryGoesToTheCurrentDirectory	PASS 6
+org.testng.internal.UtilsTest#aNameThatIsNotInTheOutputDirectoryIsRejected	PASS 21
+org.testng.internal.UtilsTest#aResourceDoesNotReplaceASymbolicLink	PASS 1
+org.testng.internal.UtilsTest#aResourceReplacesTheWholeFile	PASS 1
+org.testng.internal.UtilsTest#aShorterTextReplacesTheWholeFile	PASS 3
+org.testng.internal.UtilsTest#aSymbolicLinkIsNotFollowed	PASS 3
 org.testng.internal.UtilsTest#buildStackTraceShouldBeFailsafe	PASS 1
 org.testng.internal.UtilsTest#createEmptyStringWhenJoiningEmptyListWithJoin	PASS 1
 org.testng.internal.UtilsTest#createEmptyStringWhenJoiningEmptyListWithJoinStrings	PASS 1
@@ -698,6 +707,7 @@ org.testng.internal.UtilsTest#shortStackTraceKeepsTheMessageAndTheCauses	PASS 1
 org.testng.internal.UtilsTest#splitCommaSeparatedTrimsEveryPieceAndDropsTheEmptyOnes	PASS 1
 org.testng.internal.UtilsTest#splitOnLiteralDoesNotReadTheSeparatorAsAPattern	PASS 1
 org.testng.internal.UtilsTest#splitOnLiteralMatchesStringSplit	PASS 9
+org.testng.internal.UtilsTest#theRootOfADriveCanBeTheOutputDirectory	SKIP 3
 org.testng.internal.UtilsTest#toStringIsFailsafeAgainstAnError	PASS 1
 org.testng.internal.UtilsTest#toStringOfAnArrayIsFailsafeToo	PASS 1
 org.testng.internal.UtilsTest#toStringShouldBeFailsafe	PASS 1
@@ -2023,7 +2033,10 @@ test.reports.ReportPathSecurityTest#unnamedContextKeepsLegacyJUnitXmlFileName	PA
 test.reports.ReportPathSecurityTest#unnamedContextKeepsLegacyXmlFragmentName	PASS 1
 test.reports.ReportPathSecurityTest$FailingTest#fails	PASS 1
 test.reports.ReportPathSecurityTest$PassingTest#passes	PASS 1
+test.reports.ReportTest#aNameThatTheLocaleCannotHoldStillHasItsReports	PASS 1
+test.reports.ReportTest#aPageThatCannotBeWrittenIsLoggedWithTheException	PASS 1
 test.reports.ReportTest#directoryShouldBeSuiteName	PASS 1
+test.reports.ReportTest#everyHtmlPageDeclaresItsCharset	PASS 1
 test.reports.ReportTest#mutableDataProviderParameterIsSnapshotted	PASS 1
 test.reports.ReportTest#oneDirectoryPerSuite	PASS 1
 test.reports.ReportTest#reportArraysToString	PASS 1
